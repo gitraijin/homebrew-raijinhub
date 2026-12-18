@@ -1,6 +1,6 @@
 cask "fujin-air" do
-  # Intel: the x86_64 .dmg follows with the build (homebrew on Intel has no
-  # bottles since 2026, the GStreamer source build is slow there).
+  # Apple Silicon only: there is no Intel build (Homebrew has no bottles for
+  # Intel Macs since 2026).
   arch arm: "arm64"
 
   version "0.2.7"

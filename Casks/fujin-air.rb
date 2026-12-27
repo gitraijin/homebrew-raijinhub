@@ -3,8 +3,8 @@ cask "fujin-air" do
   # Intel Macs since 2026).
   arch arm: "arm64"
 
-  version "0.2.7"
-  sha256 arm: "c7fe4eb87b9befb6d71d8adea158cc4514bd830c7d8539cd07f397999ee25318"
+  version "0.2.11"
+  sha256 arm: "fe34b5f84b4ec453e8d4378289097e18427d58f41d33c25e7b6e340220d77b3f"
 
   url "https://github.com/gitraijin/Fujin-Air-Desktop/releases/download/v#{version}/fujin-air-desktop-#{version}-macos-#{arch}.dmg"
   name "Fujin Air"

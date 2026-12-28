@@ -1,7 +1,6 @@
 class Kinko < Formula
-  desc "Nostr signer for the command line: keeps your keys, signs for your apps"
+  desc "Nostr signer for the terminal: keeps your keys, signs for your apps"
   homepage "https://raijinhub.com/kinko/"
-  version "0.1.0"
   license "AGPL-3.0-only"
 
   on_macos do

@@ -2,6 +2,16 @@
 
 Homebrew tap for the RaijinHub desktop apps.
 
+## Kinko (command line)
+
+```sh
+brew install gitraijin/raijinhub/kinko
+```
+
+A Nostr signer for the terminal, macOS and Linux
+([source](https://github.com/gitraijin/Kinko-Desktop)). On a new release: set the
+version, the four addresses and the four sums (from its `SHA256SUMS`) in `Formula/kinko.rb`.
+
 ## Fujin Air (desktop)
 
 ```sh
